@@ -1,0 +1,2 @@
+# DHILIP.DEV
+Responsive static portfolio. Open index.html in a browser, or deploy this directory to any static web host. No build step or backend required. Fonts load from Google Fonts when internet is available; fallback fonts work offline. The terminal is a simulated command interface, not a shell. Project architecture is conceptual, not an actual screenshot. Contact uses email links. The bundled résumé has phone number and date of birth/age redacted; review before publishing. 
